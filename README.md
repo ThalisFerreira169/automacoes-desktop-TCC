@@ -4,8 +4,8 @@ Este é um software feito para automação de testes em ambientes Desktop feito 
 
 ## Sumário
 - [Estrutura do repositório](#estrutura-do-repositório)
-- [Compilar](#compilar)
-- [Executar](#executar)
+- [Como compilar o projeto](#como-compilar-o-projeto)
+- [Como executar o projeto](#como-executar-o-projeto)
 - [Uso (passo a passo)](#uso-passo-a-passo)
 - [Arquitetura / arquivos principais](#arquitetura--arquivos-principais)
 - [Autor](#autor)
@@ -31,7 +31,7 @@ Este é um software feito para automação de testes em ambientes Desktop feito 
 
 ---
 
-## Compilar o projeto
+## Como compilar o projeto
 
 ### Usando o Makefile (recomendado)
 Abra o terminal **MinGW/MSYS2** na pasta do projeto e execute:
@@ -53,7 +53,7 @@ gcc core/automation.c core/mouseActions.c core/typeText.c gui/main.c -o Automati
 
 ---
 
-## Executar
+## Como executar o projeto
 
 Após a compilação, execute o programa normalmente:
 
